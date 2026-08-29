@@ -12,11 +12,7 @@
 
 <br/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="light_mode.svg" />
-  <img alt="al-hussein31's GitHub profile" src="dark_mode.svg" />
-</picture>
+
 
 <!-- CONNECT BADGES -->
 <a href="https://forgegrowth.ng" target="_blank">
@@ -40,6 +36,11 @@
 </div>
 
 ---
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="light_mode.svg" />
+  <img alt="al-hussein31's GitHub profile" src="dark_mode.svg" />
+</picture>
 
 ## `> whoami`
 

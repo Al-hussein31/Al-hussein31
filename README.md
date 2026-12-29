@@ -1,253 +1,103 @@
-<div align="center">
+<!-- Capsule Header -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,4,6,8&height=200&section=header&text=Hussein%20Yahaya&fontSize=50&fontAlignY=35&desc=Senior%20Full-Stack%20Engineer%20%7C%20Team%20Lead&descAlignY=55&descSize=20" width="100%" />
+</p>
 
-<!-- HEADER BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FFAA,100:0969DA&height=200&section=header&text=Hussein%20Yahaya&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Builder.%20Dev.%20Founder.&descAlignY=58&descSize=20" width="100%" />
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Al-hussein31&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+  <img src="https://img.shields.io/badge/GitHub-PRO-6f42c1?style=flat&logo=github&logoColor=white" alt="GitHub PRO" />
+  <img src="https://img.shields.io/badge/Pair%20Extraordinaire-x2-1da1f2?style=flat" alt="Pair Extraordinaire x2" />
+  <img src="https://img.shields.io/badge/Pull%20Shark-x3-e25555?style=flat" alt="Pull Shark x3" />
+</p>
 
-<!-- TYPING SVG -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=600&color=00FFAA&center=true&vCenter=true&width=600&lines=Founder+%40+Forge+Growth+%F0%9F%94%A5;Full-Stack+Dev+%7C+TypeScript+%2B+Go+%2B+Rust;Building+tools+that+help+businesses+scale;NeoVim+%2B+Ghostty+terminal+nerd" />
-  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=600&color=0969DA&center=true&vCenter=true&width=600&lines=Founder+%40+Forge+Growth+%F0%9F%94%A5;Full-Stack+Dev+%7C+TypeScript+%2B+Go+%2B+Rust;Building+tools+that+help+businesses+scale;NeoVim+%2B+Ghostty+terminal+nerd" />
-  <img alt="Typing SVG" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=600&color=00FFAA&center=true&vCenter=true&width=600&lines=Founder+%40+Forge+Growth+%F0%9F%94%A5;Full-Stack+Dev+%7C+TypeScript+%2B+Go+%2B+Rust;Building+tools+that+help+businesses+scale;NeoVim+%2B+Ghostty+terminal+nerd" />
-</picture>
-
-<br/>
-
-
-
-<!-- CONNECT BADGES -->
-<a href="https://forgegrowth.ng" target="_blank">
-  <img src="https://img.shields.io/badge/ForgeGrowth-000?style=for-the-badge&logo=google-chrome&logoColor=00FFAA" alt="ForgeGrowth" />
-</a>
-<a href="https://instagram.com/hussein.yh" target="_blank">
-  <img src="https://img.shields.io/badge/Instagram-000?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram" />
-</a>
-<a href="https://www.linkedin.com/in/hussein-yahaya-88819b24a/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
-</a>
-<a href="mailto:hussein@forgegrowth.ng" target="_blank">
-  <img src="https://img.shields.io/badge/Business-hussein%40forgegrowth.ng-000?style=for-the-badge&logo=protonmail&logoColor=00FFAA" alt="Business Email" />
-</a>
-
-<br/><br/>
-
-<!-- PROFILE VIEWS -->
-<img src="https://komarev.com/ghpvc/?username=Al-hussein31&label=PROFILE+VIEWS&color=00FFAA&style=flat-square" alt="Profile Views" />
-
-</div>
-
----
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="light_mode.svg" />
-  <img alt="al-hussein31's GitHub profile" src="dark_mode.svg" />
-</picture>
-
-## `> whoami`
-
-```typescript
-const hussein = {
-  name:       "Hussein Yahaya",
-  role:       "Founder & Full-Stack Developer",
-  company:    "Forge Growth 🔥",
-  location:   "Nigeria 🇳🇬",
-  mission:    "Building tools that help businesses scale",
-  editor:     ["NeoVim", "Ghostty Terminal"],
-  currentFocus: [
-    "Scaling ForgeGrowth",
-    "Mastering Go + Rust",
-    "Shipping products that matter",
-  ],
-  funFact:    "My config files are more organized than my life 😅",
-};
-```
+<p align="center">
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Senior+Full-Stack+Engineer;Team+Lead+at+Lodenix;Building+Production+Systems;TypeScript+%7C+Go+%7C+Rust+%7C+Python;React+%7C+Next.js+%7C+Node.js+%7C+AWS" alt="Typing SVG" /></a>
+</p>
 
 ---
 
-## `> forge --what-we-build`
+## whoami
 
-<div align="center">
+I am Hussein Yahaya, a senior full-stack engineer and team lead based in Nigeria. I build production systems that ship, and I lead the engineering team at **Lodenix** (6 engineers) where we design, build, and deploy high-impact platforms.
 
-```
-╔══════════════════════════════════════════════════════════════╗
-║                                                              ║
-║    ███████╗ ██████╗ ██████╗  ██████╗ ███████╗               ║
-║    ██╔════╝██╔═══██╗██╔══██╗██╔════╝ ██╔════╝               ║
-║    █████╗  ██║   ██║██████╔╝██║  ███╗█████╗                 ║
-║    ██╔══╝  ██║   ██║██╔══██╗██║   ██║██╔══╝                 ║
-║    ██║     ╚██████╔╝██║  ██║╚██████╔╝███████╗               ║
-║    ╚═╝      ╚═════╝ ╚═╝  ╚═╝ ╚═════╝ ╚══════╝               ║
-║                                                              ║
-║    ██████╗ ██████╗  ██████╗ ██╗    ██╗████████╗██╗  ██╗     ║
-║   ██╔════╝ ██╔══██╗██╔═══██╗██║    ██║╚══██╔══╝██║  ██║     ║
-║   ██║  ███╗██████╔╝██║   ██║██║ █╗ ██║   ██║   ███████║     ║
-║   ██║   ██║██╔══██╗██║   ██║██║███╗██║   ██║   ██╔══██║     ║
-║   ╚██████╔╝██║  ██║╚██████╔╝╚███╔███╔╝   ██║   ██║  ██║     ║
-║    ╚═════╝ ╚═╝  ╚═╝ ╚═════╝  ╚══╝╚══╝    ╚═╝   ╚═╝  ╚═╝     ║
-║                                                              ║
-║             where code meets business                        ║
-╚══════════════════════════════════════════════════════════════╝
-```
-
-**🌍 [forgegrowth.ng](https://forgegrowth.ng)** — building the tools African businesses need to scale
-
-</div>
+I am the founder of **Forge Growth Digital Limited**, a SaaS company where I ship and maintain products that serve real users. This means I understand both the code and the business it drives.
 
 ---
 
-## `> tech --stack`
+## what I build
 
-<div align="center">
-
-### Core
-<img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,tailwind&theme=dark" />
-
-### Cloud & Infrastructure
-<img src="https://skillicons.dev/icons?i=aws,gcp,docker,vercel,postgres&theme=dark" />
-
-### Currently Learning
-<img src="https://skillicons.dev/icons?i=go,rust,py&theme=dark" />
-
-### Tools & Workflow
-<img src="https://skillicons.dev/icons?i=neovim,git,github,linux,lua&theme=dark" />
-
-</div>
-
-<br/>
-
-<details>
-<summary><b>📊 Stack breakdown (click to expand)</b></summary>
-
-<br/>
-
-| Layer | Tech |
-|-------|------|
-| **Languages** | TypeScript · JavaScript · Lua · Go* · Rust* · Python* |
-| **Frontend** | React · Next.js · Tailwind CSS |
-| **Backend** | Node.js · REST · tRPC |
-| **Cloud** | AWS · GCP · Vercel |
-| **Database** | PostgreSQL · Prisma |
-| **Editor** | NeoVim + Ghostty |
-| **OS** | macOS, Linux |
-
-<sup>* actively learning</sup>
-
-</details>
+| Project | Description |
+|---|---|
+| **transfer-chaser** | A rules engine for the Central Bank of Nigeria. Processes transfer compliance logic at scale. |
+| **DevCollab** | A collaboration platform for developers. Real-time, opinionated, built for teams. |
+| **Lodenix** | Full-service engineering team. We take projects from zero to production. |
 
 ---
 
-## `> git stats --user=Al-hussein31`
+## my stack
 
-<div align="center">
-
-<!-- GitHub Stats Badges — 100% uptime, powered by shields.io + GitHub API directly -->
-![Followers](https://img.shields.io/github/followers/Al-hussein31?style=for-the-badge&color=00FFAA&labelColor=0D1117&logo=github&label=Followers)
-![Stars](https://img.shields.io/github/stars/Al-hussein31?style=for-the-badge&color=00FFAA&labelColor=0D1117&logo=github&label=Total%20Stars)
-![Repos](https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/Al-hussein31&query=public_repos&style=for-the-badge&color=00FFAA&labelColor=0D1117&logo=github&label=Repos)
-
-</div>
-
-<div align="center">
-
-<!-- Profile Summary Cards — separate service, much more reliable than readme-stats -->
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Al-hussein31&theme=github_dark" width="100%" alt="Profile Summary" />
-
-</div>
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Al-hussein31&theme=github_dark" width="32%" alt="Repos per Language" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Al-hussein31&theme=github_dark" width="32%" alt="Most Commit Language" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Al-hussein31&theme=github_dark" width="32%" alt="Stats" />
-
-</div>
-
-<div align="center">
-
-<!-- Streak — demolab (the OG, most stable) -->
-<img src="https://streak-stats.demolab.com?user=Al-hussein31&hide_border=true&background=0D1117&ring=00FFAA&fire=00FFAA&currStreakLabel=00FFAA&sideLabels=ffffff&dates=888888&sideNums=ffffff&currStreakNum=00FFAA" alt="GitHub Streak" />
-
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
+  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" />
+</p>
 
 ---
 
-## `> trophy --display`
+## Stats
 
-<div align="center">
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Al-hussein31&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Al-hussein31&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="170" />
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy.vercel.app/?username=Al-hussein31&theme=darkhub&no-frame=true&column=4&margin-w=12&margin-h=12&no-bg=true" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-trophy.vercel.app/?username=Al-hussein31&theme=flat&no-frame=true&column=4&margin-w=12&margin-h=12" />
-  <img src="https://github-profile-trophy.vercel.app/?username=Al-hussein31&theme=darkhub&no-frame=true&column=4&margin-w=12&margin-h=12&no-bg=true" alt="GitHub Trophies" />
-</picture>
-
-</div>
-
----
-
-## `> contributions --snake`
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" />
-  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" />
-</picture>
-
-</div>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Al-hussein31&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
 
 ---
 
-## `> activity --graph`
+## Trophies
 
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Al-hussein31&bg_color=0D1117&color=00FFAA&line=00FFAA&point=ffffff&area=true&area_color=00FFAA&hide_border=true" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Al-hussein31&bg_color=ffffff&color=0969DA&line=0969DA&point=0969DA&area=true&area_color=0969DA&hide_border=true" />
-  <img alt="Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=Al-hussein31&bg_color=0D1117&color=00FFAA&line=00FFAA&point=ffffff&area=true&area_color=00FFAA&hide_border=true" width="100%" />
-</picture>
-
-</div>
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Al-hussein31&theme=tokyonight&no-frame=true&no-bg=true&row=2&column=4" alt="GitHub Trophies" />
+</p>
 
 ---
 
-## `> Porfolio`
+## Activity
 
- **[hussein](https://hussein.forgegrowth.ng)**
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Al-hussein31&theme=tokyo-night&hide_border=true&custom_title=Contribution%20Graph&bg_color=0d1117&line=58a6ff&point=58a6ff&area=true" width="95%" />
+</p>
 
-
- Just code, systems, and growth.
-
----
-
-## `> connect --reach-me`
-
-<div align="center">
-
-| Channel | Link |
-|---------|------|
-| 🌐 **Company** | [forgegrowth.ng](https://forgegrowth.ng) |
-| 📸 **Instagram** | [@hussein.yh](https://instagram.com/hussein.yh) |
-| 💼 **LinkedIn** | [Hussein Yahaya](https://www.linkedin.com/in/hussein-yahaya-88819b24a/) |
-| 📧 **Business** | [hussein@forgegrowth.ng](mailto:hussein@forgegrowth.ng) |
-| 📬 **Personal** | [husseinyahaya640@gmail.com](mailto:husseinyahaya640@gmail.com) |
-
-<br/>
-
-<a href="https://forgegrowth.ng"><img src="https://img.shields.io/badge/ForgeGrowth-000?style=for-the-badge&logo=google-chrome&logoColor=00FFAA" /></a>
-<a href="https://instagram.com/hussein.yh"><img src="https://img.shields.io/badge/Instagram-000?style=for-the-badge&logo=instagram&logoColor=E4405F" /></a>
-<a href="https://www.linkedin.com/in/hussein-yahaya-88819b24a/"><img src="https://img.shields.io/badge/LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=0A66C2" /></a>
-<a href="mailto:hussein@forgegrowth.ng"><img src="https://img.shields.io/badge/Email%20Me-000?style=for-the-badge&logo=protonmail&logoColor=00FFAA" /></a>
-
-</div>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Al-hussein31/Al-hussein31/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Al-hussein31/Al-hussein31/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/Al-hussein31/Al-hussein31/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
 
 ---
 
-<div align="center">
+## let's work
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0969DA,100:00FFAA&height=120&section=footer&animation=fadeIn" width="100%" />
+I take on contract development work for teams that need a senior engineer who can lead, build, and ship. If you have a project that needs a full-stack lead, reach out.
 
-<sub>Built with 💚 by Hussein · Powered by coffee and <code>:wq</code></sub>
+<p align="center">
+  <a href="mailto:husseinyahaya640@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/hussein-yahaya-747b4442b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://forgegrowth.ng"><img src="https://img.shields.io/badge/ForgeGrowth-000000?style=for-the-badge&logo=react&logoColor=white" /></a>
+</p>
 
-</div>
+<!-- Capsule Footer -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,4,6,8&height=120&section=footer" width="100%" />
+</p>

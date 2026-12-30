@@ -20,7 +20,7 @@ I build software and stay with it until it is live and working. Small projects g
 | **[Morpheus](https://github.com/Al-hussein31/morpheus)** | Opens apps, searches, records and sends by voice. Speech never leaves the Mac | Python, Workers AI |
 | **[Chaser](https://github.com/Lodenix/transfer-chaser)** | Reads a failed-transfer alert, drafts the complaint and tracks the bank's deadline. Hackathon team build | TypeScript, React, Node |
 
-**Client sites:** [Peniel Children Academy](https://peniel-children.vercel.app) and [Noble Guide Academy](https://noble-guide.vercel.app)  
+**Client sites:** [Metal Bricks & Mortar](https://www.mbmstructures.com.ng), [Sarahz Legal Consult](https://www.sarahzlegalconsult.com.ng), [Peniel Children Academy](https://peniel-children.vercel.app) and [Noble Guide Academy](https://noble-guide.vercel.app)  
 **My own product:** [Forge Growth](https://forgegrowth.ng), a WhatsApp sales assistant
 
 ## What I work in

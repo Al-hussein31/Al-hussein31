@@ -29,4 +29,6 @@ I build software and stay with it until it is live and working. Small projects g
 **Shipping on:** Cloudflare Workers, Docker, AWS, Vercel, Linux  
 **Learning in the open:** Go, Rust
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/activity-still.svg"><img src="assets/activity.svg" width="100%" alt="Contributions in the last year, one column a week"></picture>
+## The last 12 months
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/activity-still.svg"><img src="assets/activity.svg" width="100%" alt="GitHub stats for the last year: contributions, active days, longest streak and busiest day"></picture>
